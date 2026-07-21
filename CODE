@@ -1,0 +1,49 @@
+#MY CODE SO FAR
+import numpy as np
+
+
+# Luxury fashion portfolio prices (£)
+prices = np.array([
+    8500,  # Chanel Classic Flap
+    4200,  # Dior Saddle Bag
+    1800,  # Miu Miu Arcadie
+    3100,  # Prada Re-Edition
+    7600   # Loewe Puzzle
+])
+
+
+# Display portfolio prices
+print("Luxury Fashion Portfolio:")
+print(prices)
+
+
+# Check number of items in portfolio
+portfolio_size = prices.shape
+
+print("\nNumber of items:")
+print(portfolio_size)
+
+
+# Calculate average item price
+average_price = np.mean(prices)
+
+print("\nAverage item price:")
+print(average_price)
+
+
+# Find highest and lowest priced items
+most_expensive = np.max(prices)
+cheapest = np.min(prices)
+
+print("\nMost expensive item:")
+print(most_expensive)
+
+print("\nCheapest item:")
+print(cheapest)
+
+
+# Filter items above £5000
+luxury_items = prices[prices > 5000]
+
+print("\nItems above £5000:")
+print(luxury_items)
